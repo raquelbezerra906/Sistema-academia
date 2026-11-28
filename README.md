@@ -1,61 +1,89 @@
-# Sistema de Gerenciamento de Academia
+**Sistema de Gerenciamento de Academia**
 
-## Sobre o projeto
+**Sobre o projeto**
 
-Este projeto foi desenvolvido como atividade acadêmica do curso de **Análise e Desenvolvimento de Sistemas (ADS)**, utilizando a linguagem Java e aplicando conceitos de Programação Orientada a Objetos (POO).
+O Sistema de Gerenciamento de Academia é um projeto acadêmico desenvolvido em Java, como parte da disciplina de Programação Orientada a Objetos do curso de Análise e Desenvolvimento de Sistemas (ADS).
 
-O objetivo é desenvolver um sistema para auxiliar no gerenciamento de uma academia, organizando informações de alunos, matrículas, planos e avaliações físicas.
+O sistema tem como objetivo facilitar o gerenciamento de uma academia, permitindo organizar alunos, planos, matrículas e avaliações físicas.
 
-## Funcionalidades
+O sistema é destinado aos responsáveis pelo gerenciamento da academia e oferece operações de cadastro, consulta, atualização, controle de matrículas e acompanhamento das informações.
 
-- Cadastro de alunos;
-- Listagem e consulta de alunos;
-- Atualização dos dados dos alunos;
-- Desativação de alunos;
-- Validação da idade mínima de 14 anos;
-- Controle dos status de matrícula;
-- Cálculo do IMC por meio da avaliação física.
+**Funcionalidades**
 
-## Tecnologias utilizadas
+- Cadastrar, listar, consultar e atualizar alunos.
+- Desativar alunos respeitando as regras de matrícula.
+- Cadastrar e gerenciar planos.
+- Realizar matrículas de alunos.
+- Controlar os status das matrículas.
+- Registrar avaliações físicas.
+- Calcular o IMC dos alunos.
+- Realizar cálculos relacionados aos planos e às cobranças.
+- Consultar relatórios e resumos do sistema.
 
-- **Java** — linguagem de programação;
-- **IntelliJ IDEA** — ambiente de desenvolvimento (IDE).
+**Regras de negócio**
 
-## Conceitos de Programação Orientada a Objetos
+As regras de negócio definem as condições que devem ser respeitadas durante o funcionamento do sistema.
 
-Durante o desenvolvimento, são aplicados os seguintes conceitos:
+- O aluno deve ter idade mínima de 14 anos para ser cadastrado.
+- Um aluno com matrícula ativa não pode ser desativado.
+- Uma matrícula deve estar vinculada a um aluno e a um plano.
+- O sistema deve controlar os estados das matrículas.
+- Operações incompatíveis com o estado da matrícula devem ser impedidas.
 
-- **Encapsulamento:** proteção dos atributos por meio de modificadores de acesso e métodos getters e setters.
+**Conceitos de Programação Orientada a Objetos**
+
+**O projeto utiliza os seguintes conceitos:**
+
+- **Classes e objetos:** representação das entidades do sistema.
+- **Encapsulamento:** proteção dos atributos e controle de acesso.
 - **Construtores:** inicialização dos objetos.
-- **Enum:** representação dos possíveis status de matrícula.
-- **Composição:** utilização da classe de avaliação física como parte da matrícula.
-- **ArrayList:** armazenamento e gerenciamento de coleções de objetos.
+- **Associação:** relacionamento entre alunos e matrículas.
+- **Agregação e composição:** representação dos relacionamentos entre as entidades.
+- **Herança:** especialização de classes.
+- **Classe abstrata:** definição de características e comportamentos comuns.
+- **Polimorfismo:** execução de comportamentos diferentes por meio de referências da superclasse.
+- **Interface:** definição de comportamentos implementados por diferentes classes.
+- **Enum:** representação dos estados das matrículas.
+- **ArrayList:** armazenamento e manipulação de coleções de objetos.
+- **Sobrescrita:** implementação de comportamentos específicos utilizando `@Override`.
 
-## Organização do projeto
+**Tecnologias utilizadas**
 
-As principais classes do projeto incluem:
+- Java
+- IntelliJ IDEA
 
-| Classe | Responsabilidade |
-|---|---|
-| `Aluno` | Armazenar e gerenciar os dados dos alunos. |
-| `AvaliacaoFisica` | Armazenar dados físicos e calcular o IMC. |
-| `StatusMatricula` | Representar os status de matrícula. |
-| `GerenciadorAcademia` | Reunir operações de gerenciamento do sistema. |
-| `Matricula` | Representar as matrículas dos alunos. |
-| `Plano` | Representar os planos da academia. |
+**Como executar o projeto**
 
-## Como executar
-
-1. Clone ou baixe este repositório.
+1. Baixe ou clone este repositório.
 2. Abra o projeto no IntelliJ IDEA.
-3. Aguarde o carregamento dos arquivos Java.
-4. Execute a classe `Main`.
-5. Utilize o menu apresentado no console para interagir com o sistema.
+3. Aguarde o carregamento dos arquivos.
+4. Localize a classe `Main.java`.
+5. Execute o método `main`.
+6. Utilize o menu apresentado no console.
 
-## Objetivo acadêmico
+**Roteiro de utilização**
 
-Este projeto tem como finalidade colocar em prática os conhecimentos adquiridos na disciplina de Programação Orientada a Objetos, desenvolvendo a lógica de programação, a organização de classes e a aplicação dos conceitos fundamentais de Java.
+1. Inicie o sistema.
+2. Cadastre um aluno.
+3. Consulte ou liste os alunos cadastrados.
+4. Cadastre ou consulte um plano.
+5. Realize uma matrícula.
+6. Consulte os dados da matrícula.
+7. Realize uma avaliação física e consulte o IMC.
+8. Consulte os relatórios disponíveis.
+9. Teste uma operação inválida para verificar as validações do sistema.
 
----
+**Integrantes e contribuições**
 
-**Desenvolvido como projeto acadêmico do curso de Análise e Desenvolvimento de Sistemas (ADS).**
+- *Integrante 1:* Cadastro de alunos, enum e avaliação física.
+- *Integrante 2:* Desenvolvimento dos planos e das formas de cobrança.
+- *Integrante 3:* Gerenciamento das matrículas, regras de negócio, relatórios e menu principal.
+
+**Objetivo acadêmico**
+
+O projeto tem como finalidade aplicar os conhecimentos de Programação Orientada a Objetos utilizando Java, desenvolvendo a capacidade de modelar sistemas, organizar classes, estabelecer relacionamentos entre objetos e implementar regras de negócio.
+
+
+
+**Projeto Integrador — Programação Orientada a Objetos | Java**  
+**Curso:** Análise e Desenvolvimento de Sistemas (ADS)
